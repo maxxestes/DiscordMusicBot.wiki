@@ -3,11 +3,11 @@ This program is the codebase for a JavaScript Node-based discord bot that is abl
 
 ### Commands<br>
 
-"*play *title*" - search for a video on youtube with this title.<br>
-"*add *Spotify-playlist-link*" - link any public Spotify playlist to add all the songs to the queue.<br>
-"*skip" - Skip the current song.<br>
-"*pause" - pause the current song.<br>
-"*unpause" - unpause the current song.<br>
-"*stop" - clears the current queue and disconnects the bot.<br>
-"*queue" - Prints the current queue.<br>
-"*move *index*" - moves the song at the given index to the front of the queue.<br>
+"/search *title*" - search for a video on youtube with this title.<br>
+"/play-spotify *Spotify-playlist-link*" - link any public Spotify playlist to add all the songs to the queue.<br>
+"/skip" - Skip the current song.<br>
+"/pause" - pause the current song.<br>
+"/unpause" - unpause the current song.<br>
+"/stop" - clears the current queue and disconnects the bot.<br>
+"/show-queue" - Prints the current queue.<br>
+"/move-to-front *index*" - moves the song at the given index to the front of the queue.<br>
